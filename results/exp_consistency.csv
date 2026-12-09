@@ -1,0 +1,6 @@
+﻿image,person_boxes,mask_instances,main_box_coverage,mask_purity,person_pixel_ratio
+01_women_coat.jpg,1,1,0.628,0.988,0.1908
+02_women_coat_skirt.jpg,5,4,0.672,0.85,0.2609
+03_men_beige_suit.jpg,1,1,0.716,0.993,0.2342
+04_men_navy_suit.jpg,10,8,0.65,0.752,0.1913
+05_plaid_coat.jpg,1,1,0.767,0.926,0.3208

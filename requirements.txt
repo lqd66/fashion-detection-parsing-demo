@@ -1,0 +1,9 @@
+# 基于 PyTorch / torchvision 预训练模型，无额外训练
+torch>=2.0
+torchvision>=0.15
+
+# 图像处理与可视化
+numpy>=1.24
+opencv-python-headless>=4.8
+pillow>=9.5
+matplotlib>=3.7

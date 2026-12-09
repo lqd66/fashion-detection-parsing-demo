@@ -1,0 +1,6 @@
+﻿image,width,height,persons,accessories,max_score,person_pixel_ratio,seg_foreground_classes,t_detect_s,t_segment_s,t_total_s,main_color_1,main_color_2
+01_women_coat.jpg,1440,1797,1,0,0.995,0.1908,1,1.14,0.84,2.24,黑色(91%),军绿(4%)
+02_women_coat_skirt.jpg,690,920,5,2,0.998,0.2609,1,1.08,0.84,1.99,灰色(43%),黑色(22%)
+03_men_beige_suit.jpg,1000,750,1,0,1.0,0.2342,1,1.06,0.84,1.99,卡其(53%),酒红(22%)
+04_men_navy_suit.jpg,1840,1035,10,5,1.0,0.1913,2,1.32,1.21,2.73,黑色(38%),灰色(32%)
+05_plaid_coat.jpg,450,450,1,2,0.999,0.3208,1,0.91,0.66,1.6,米白(35%),浅灰(31%)

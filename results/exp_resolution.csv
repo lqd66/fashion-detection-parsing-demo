@@ -1,0 +1,4 @@
+﻿seg_short_side,avg_time_s,avg_person_ratio,avg_foreground_classes
+320,0.528,0.2361,1.2
+480,0.996,0.2396,1.2
+640,1.743,0.2464,1.2
