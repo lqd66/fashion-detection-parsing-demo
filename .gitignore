@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vscode/
+.ipynb_checkpoints/
+.DS_Store
+
+# 模型权重缓存（体积大，不入库）
+*.pth
+*.pt
+checkpoints/
+
+# 临时输出
+*_tmp*
